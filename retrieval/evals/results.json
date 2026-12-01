@@ -1,0 +1,38 @@
+{
+  "full pipeline (HyDE + hybrid + rerank)": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.863,
+    "final_recall@k": 1.0,
+    "final_mrr": 0.701
+  },
+  "no HyDE": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.917,
+    "final_recall@k": 1.0,
+    "final_mrr": 0.737
+  },
+  "no rerank (late interaction off)": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.863,
+    "final_recall@k": 1.0,
+    "final_mrr": 0.863
+  },
+  "no RRF (weighted fusion)": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.437,
+    "final_recall@k": 0.929,
+    "final_mrr": 0.671
+  },
+  "dense only": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.386,
+    "final_recall@k": 0.857,
+    "final_mrr": 0.657
+  },
+  "bm25 only": {
+    "first_stage_recall": 1.0,
+    "first_stage_mrr": 0.964,
+    "final_recall@k": 1.0,
+    "final_mrr": 0.701
+  }
+}

@@ -1,0 +1,6 @@
+[project]
+name = "pdf-pipeline"
+version = "0.1.0"
+description = "Inspectable PDF extraction pipeline without Docling"
+requires-python = ">=3.12,<3.14"
+dependencies = ["pymupdf>=1.26", "pillow", "torch", "torchvision", "transformers>=4.50,<6", "timm", "rapidocr", "onnxruntime"]

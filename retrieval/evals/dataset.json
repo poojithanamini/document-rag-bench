@@ -1,0 +1,16 @@
+[
+  {"id": "q1",  "question": "Which two variants of RAG did Lewis et al. propose?", "gold_doc": "rag_origins", "gold_keywords": ["RAG-Sequence", "RAG-Token"]},
+  {"id": "q2",  "question": "What training signal does DPR use to align questions and passages?", "gold_doc": "rag_origins", "gold_keywords": ["in-batch", "negatives", "BERT"]},
+  {"id": "q3",  "question": "When is BM25 still preferable to dense retrieval?", "gold_doc": "rag_origins", "gold_keywords": ["keyword", "entities", "out-of-vocabulary"]},
+  {"id": "q4",  "question": "How does ColBERT's MaxSim late interaction work?", "gold_doc": "late_interaction", "gold_keywords": ["token", "maximum", "summing"]},
+  {"id": "q5",  "question": "How does ColBERTv2 reduce storage cost?", "gold_doc": "late_interaction", "gold_keywords": ["residual", "compression", "centroids", "PLAID"]},
+  {"id": "q6",  "question": "Why are cross-encoders used as rerankers instead of first-stage retrievers?", "gold_doc": "late_interaction", "gold_keywords": ["slow", "rerankers", "candidates"]},
+  {"id": "q7",  "question": "What problem of over-retrieval does Self-RAG solve?", "gold_doc": "self_rag", "gold_keywords": ["reflection", "over-retrieval", "retrieval"]},
+  {"id": "q8",  "question": "What are the three Self-RAG reflection token categories?", "gold_doc": "self_rag", "gold_keywords": ["ISREL", "ISSUP", "ISUSE"]},
+  {"id": "q9",  "question": "How does FLARE decide when to trigger retrieval mid-generation?", "gold_doc": "flare", "gold_keywords": ["confidence", "lookahead", "low", "probabilities"]},
+  {"id": "q10", "question": "How can REPLUG improve a retriever when the LLM is only accessible via API?", "gold_doc": "flare", "gold_keywords": ["black box", "supervise", "fine-tuning", "KL"]},
+  {"id": "q11", "question": "What U-shaped finding did Lost in the Middle report?", "gold_doc": "long_context", "gold_keywords": ["beginning", "end", "middle"]},
+  {"id": "q12", "question": "Why does HyDE embed a hypothetical answer instead of the question?", "gold_doc": "long_context", "gold_keywords": ["hypothetical", "answer", "vocabulary gap", "zero-shot"]},
+  {"id": "q13", "question": "What are the three RAG paradigms in the Gao et al. survey?", "gold_doc": "surveys", "gold_keywords": ["Naive", "Advanced", "Modular"]},
+  {"id": "q14", "question": "Why should retrieval and generation be evaluated separately, per Barnett et al.?", "gold_doc": "surveys", "gold_keywords": ["retrieval", "generation", "separately", "gold document"]}
+]

@@ -1,0 +1,5 @@
+The Lost in the Middle study by Liu et al. in 2023 examined how language models use long contexts. Across multiple models and tasks, performance followed a U-shaped curve: information at the very beginning or very end of the prompt is used reliably, while relevant information placed in the middle is frequently ignored, even when the model has a sufficiently long context window.
+
+The practical consequence for RAG systems is that reranking is mandatory. The most relevant documents must be moved to the edges of the context window rather than left in whatever order the retriever returned them. A common strategy places the single best passage first and the second best last.
+
+HyDE, Precise Zero-Shot Dense Retrieval without Relevance Labels by Gao et al. in 2022, converts a question into a hypothetical answer document using an LLM, then embeds that fake answer to search the index. The insight is that embedding similarity is higher between two answers than between a question and an answer, so searching answer-to-answer closes the vocabulary gap that plagues zero-shot dense retrieval.
