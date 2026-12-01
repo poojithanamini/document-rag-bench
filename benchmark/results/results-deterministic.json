@@ -1,0 +1,1625 @@
+{
+  "answerer": "deterministic",
+  "retrieval_text": "markup-stripped",
+  "parsers": {
+    "native": {
+      "summary": {
+        "all": {
+          "questions": 30,
+          "evidence_at_1": 20,
+          "evidence_at_3": 20,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "abstained": 10,
+            "correct": 10,
+            "empty_extraction": 10
+          },
+          "parse_seconds": 0.011
+        },
+        "table": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 0,
+          "grounded_exact_match": 0,
+          "outcomes": {
+            "abstained": 10
+          },
+          "parse_seconds": 0.002
+        },
+        "columns": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "correct": 10
+          },
+          "parse_seconds": 0.006
+        },
+        "scan": {
+          "questions": 10,
+          "evidence_at_1": 0,
+          "evidence_at_3": 0,
+          "answer_exact_match": 0,
+          "grounded_exact_match": 0,
+          "outcomes": {
+            "empty_extraction": 10
+          },
+          "parse_seconds": 0.003
+        }
+      },
+      "parse_seconds_by_document": {
+        "ash": 0.003,
+        "birch": 0.005,
+        "cedar": 0.001,
+        "maple": 0.001,
+        "spruce": 0.0,
+        "willow": 0.001
+      },
+      "cases": [
+        {
+          "id": "cedar-1",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Aster?",
+          "answer": "11",
+          "entity": "Aster",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "cedar-2",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Basin?",
+          "answer": "14",
+          "entity": "Basin",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "cedar-3",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Coral?",
+          "answer": "17",
+          "entity": "Coral",
+          "retrieved": [
+            "cedar",
+            "birch",
+            "maple"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "cedar-4",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Dover?",
+          "answer": "20",
+          "entity": "Dover",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "cedar-5",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Elm?",
+          "answer": "23",
+          "entity": "Elm",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "maple-1",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Aster?",
+          "answer": "30",
+          "entity": "Aster",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "maple-2",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Basin?",
+          "answer": "33",
+          "entity": "Basin",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "maple-3",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Coral?",
+          "answer": "36",
+          "entity": "Coral",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "maple-4",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Dover?",
+          "answer": "39",
+          "entity": "Dover",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "maple-5",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Elm?",
+          "answer": "42",
+          "entity": "Elm",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "birch-1",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Aster?",
+          "answer": "49",
+          "entity": "Aster",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "49",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-2",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Basin?",
+          "answer": "52",
+          "entity": "Basin",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "52",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-3",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Coral?",
+          "answer": "55",
+          "entity": "Coral",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "55",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-4",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Dover?",
+          "answer": "58",
+          "entity": "Dover",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "58",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-5",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Elm?",
+          "answer": "61",
+          "entity": "Elm",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "61",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-1",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Aster?",
+          "answer": "68",
+          "entity": "Aster",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "68",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-2",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Basin?",
+          "answer": "71",
+          "entity": "Basin",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "71",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-3",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Coral?",
+          "answer": "74",
+          "entity": "Coral",
+          "retrieved": [
+            "willow",
+            "maple",
+            "birch"
+          ],
+          "prediction": "74",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-4",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Dover?",
+          "answer": "77",
+          "entity": "Dover",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "77",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-5",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Elm?",
+          "answer": "80",
+          "entity": "Elm",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "80",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-1",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Aster?",
+          "answer": "87",
+          "entity": "Aster",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "willow"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "spruce-2",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Basin?",
+          "answer": "90",
+          "entity": "Basin",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "willow"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "spruce-3",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Coral?",
+          "answer": "93",
+          "entity": "Coral",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "55",
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "spruce-4",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Dover?",
+          "answer": "96",
+          "entity": "Dover",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "willow"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "spruce-5",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Elm?",
+          "answer": "99",
+          "entity": "Elm",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "willow"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "ash-1",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Aster?",
+          "answer": "106",
+          "entity": "Aster",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "ash-2",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Basin?",
+          "answer": "109",
+          "entity": "Basin",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "ash-3",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Coral?",
+          "answer": "112",
+          "entity": "Coral",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "55",
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "ash-4",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Dover?",
+          "answer": "115",
+          "entity": "Dover",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        },
+        {
+          "id": "ash-5",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Elm?",
+          "answer": "118",
+          "entity": "Elm",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "birch"
+          ],
+          "prediction": null,
+          "outcome": "empty_extraction"
+        }
+      ]
+    },
+    "docling": {
+      "summary": {
+        "all": {
+          "questions": 30,
+          "evidence_at_1": 30,
+          "evidence_at_3": 30,
+          "answer_exact_match": 30,
+          "grounded_exact_match": 30,
+          "outcomes": {
+            "correct": 30
+          },
+          "parse_seconds": 183.73
+        },
+        "table": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "correct": 10
+          },
+          "parse_seconds": 2.357
+        },
+        "columns": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "correct": 10
+          },
+          "parse_seconds": 0.848
+        },
+        "scan": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "correct": 10
+          },
+          "parse_seconds": 180.525
+        }
+      },
+      "parse_seconds_by_document": {
+        "ash": 178.075,
+        "birch": 0.426,
+        "cedar": 1.247,
+        "maple": 1.11,
+        "spruce": 2.45,
+        "willow": 0.422
+      },
+      "cases": [
+        {
+          "id": "cedar-1",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Aster?",
+          "answer": "11",
+          "entity": "Aster",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "11",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-2",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Basin?",
+          "answer": "14",
+          "entity": "Basin",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "14",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-3",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Coral?",
+          "answer": "17",
+          "entity": "Coral",
+          "retrieved": [
+            "cedar",
+            "ash",
+            "maple"
+          ],
+          "prediction": "17",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-4",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Dover?",
+          "answer": "20",
+          "entity": "Dover",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "20",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-5",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Elm?",
+          "answer": "23",
+          "entity": "Elm",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "23",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-1",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Aster?",
+          "answer": "30",
+          "entity": "Aster",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "30",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-2",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Basin?",
+          "answer": "33",
+          "entity": "Basin",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "33",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-3",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Coral?",
+          "answer": "36",
+          "entity": "Coral",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "36",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-4",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Dover?",
+          "answer": "39",
+          "entity": "Dover",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "39",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-5",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Elm?",
+          "answer": "42",
+          "entity": "Elm",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "42",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-1",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Aster?",
+          "answer": "49",
+          "entity": "Aster",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "49",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-2",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Basin?",
+          "answer": "52",
+          "entity": "Basin",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "52",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-3",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Coral?",
+          "answer": "55",
+          "entity": "Coral",
+          "retrieved": [
+            "birch",
+            "cedar",
+            "willow"
+          ],
+          "prediction": "55",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-4",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Dover?",
+          "answer": "58",
+          "entity": "Dover",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "58",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-5",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Elm?",
+          "answer": "61",
+          "entity": "Elm",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "61",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-1",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Aster?",
+          "answer": "68",
+          "entity": "Aster",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "68",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-2",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Basin?",
+          "answer": "71",
+          "entity": "Basin",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "71",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-3",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Coral?",
+          "answer": "74",
+          "entity": "Coral",
+          "retrieved": [
+            "willow",
+            "birch",
+            "cedar"
+          ],
+          "prediction": "74",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-4",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Dover?",
+          "answer": "77",
+          "entity": "Dover",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "77",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-5",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Elm?",
+          "answer": "80",
+          "entity": "Elm",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "80",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-1",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Aster?",
+          "answer": "87",
+          "entity": "Aster",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "87",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-2",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Basin?",
+          "answer": "90",
+          "entity": "Basin",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "90",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-3",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Coral?",
+          "answer": "93",
+          "entity": "Coral",
+          "retrieved": [
+            "spruce",
+            "cedar",
+            "willow"
+          ],
+          "prediction": "93",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-4",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Dover?",
+          "answer": "96",
+          "entity": "Dover",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "96",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-5",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Elm?",
+          "answer": "99",
+          "entity": "Elm",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "99",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-1",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Aster?",
+          "answer": "106",
+          "entity": "Aster",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "106",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-2",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Basin?",
+          "answer": "109",
+          "entity": "Basin",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "109",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-3",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Coral?",
+          "answer": "112",
+          "entity": "Coral",
+          "retrieved": [
+            "ash",
+            "birch",
+            "cedar"
+          ],
+          "prediction": "112",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-4",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Dover?",
+          "answer": "115",
+          "entity": "Dover",
+          "retrieved": [
+            "ash",
+            "cedar",
+            "maple"
+          ],
+          "prediction": "115",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-5",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Elm?",
+          "answer": "118",
+          "entity": "Elm",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "118",
+          "outcome": "correct"
+        }
+      ]
+    },
+    "independent": {
+      "summary": {
+        "all": {
+          "questions": 30,
+          "evidence_at_1": 30,
+          "evidence_at_3": 30,
+          "answer_exact_match": 18,
+          "grounded_exact_match": 18,
+          "outcomes": {
+            "correct": 18,
+            "abstained": 12
+          },
+          "parse_seconds": 246.755
+        },
+        "table": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 10,
+          "grounded_exact_match": 10,
+          "outcomes": {
+            "correct": 10
+          },
+          "parse_seconds": 21.706
+        },
+        "columns": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 4,
+          "grounded_exact_match": 4,
+          "outcomes": {
+            "abstained": 6,
+            "correct": 4
+          },
+          "parse_seconds": 21.157
+        },
+        "scan": {
+          "questions": 10,
+          "evidence_at_1": 10,
+          "evidence_at_3": 10,
+          "answer_exact_match": 4,
+          "grounded_exact_match": 4,
+          "outcomes": {
+            "abstained": 6,
+            "correct": 4
+          },
+          "parse_seconds": 203.892
+        }
+      },
+      "parse_seconds_by_document": {
+        "ash": 192.431,
+        "birch": 11.119,
+        "cedar": 11.053,
+        "maple": 10.653,
+        "spruce": 11.461,
+        "willow": 10.038
+      },
+      "cases": [
+        {
+          "id": "cedar-1",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Aster?",
+          "answer": "11",
+          "entity": "Aster",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "11",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-2",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Basin?",
+          "answer": "14",
+          "entity": "Basin",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "14",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-3",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Coral?",
+          "answer": "17",
+          "entity": "Coral",
+          "retrieved": [
+            "cedar",
+            "ash",
+            "maple"
+          ],
+          "prediction": "17",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-4",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Dover?",
+          "answer": "20",
+          "entity": "Dover",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "20",
+          "outcome": "correct"
+        },
+        {
+          "id": "cedar-5",
+          "document": "cedar",
+          "page": 1,
+          "category": "table",
+          "question": "In the Cedar license policy, what is the standard deadline in days for Elm?",
+          "answer": "23",
+          "entity": "Elm",
+          "retrieved": [
+            "cedar",
+            "maple",
+            "ash"
+          ],
+          "prediction": "23",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-1",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Aster?",
+          "answer": "30",
+          "entity": "Aster",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "30",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-2",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Basin?",
+          "answer": "33",
+          "entity": "Basin",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "33",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-3",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Coral?",
+          "answer": "36",
+          "entity": "Coral",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "36",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-4",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Dover?",
+          "answer": "39",
+          "entity": "Dover",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "39",
+          "outcome": "correct"
+        },
+        {
+          "id": "maple-5",
+          "document": "maple",
+          "page": 1,
+          "category": "table",
+          "question": "In the Maple renewal policy, what is the standard deadline in days for Elm?",
+          "answer": "42",
+          "entity": "Elm",
+          "retrieved": [
+            "maple",
+            "cedar",
+            "ash"
+          ],
+          "prediction": "42",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-1",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Aster?",
+          "answer": "49",
+          "entity": "Aster",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "birch-2",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Basin?",
+          "answer": "52",
+          "entity": "Basin",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "birch-3",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Coral?",
+          "answer": "55",
+          "entity": "Coral",
+          "retrieved": [
+            "birch",
+            "cedar",
+            "willow"
+          ],
+          "prediction": "55",
+          "outcome": "correct"
+        },
+        {
+          "id": "birch-4",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Dover?",
+          "answer": "58",
+          "entity": "Dover",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "birch-5",
+          "document": "birch",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Birch support policy, what is the standard deadline in days for Elm?",
+          "answer": "61",
+          "entity": "Elm",
+          "retrieved": [
+            "birch",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "61",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-1",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Aster?",
+          "answer": "68",
+          "entity": "Aster",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "willow-2",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Basin?",
+          "answer": "71",
+          "entity": "Basin",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "willow-3",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Coral?",
+          "answer": "74",
+          "entity": "Coral",
+          "retrieved": [
+            "willow",
+            "birch",
+            "cedar"
+          ],
+          "prediction": "74",
+          "outcome": "correct"
+        },
+        {
+          "id": "willow-4",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Dover?",
+          "answer": "77",
+          "entity": "Dover",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "willow-5",
+          "document": "willow",
+          "page": 1,
+          "category": "columns",
+          "question": "In the Willow dispatch policy, what is the standard deadline in days for Elm?",
+          "answer": "80",
+          "entity": "Elm",
+          "retrieved": [
+            "willow",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "80",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-1",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Aster?",
+          "answer": "87",
+          "entity": "Aster",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "spruce-2",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Basin?",
+          "answer": "90",
+          "entity": "Basin",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "90",
+          "outcome": "correct"
+        },
+        {
+          "id": "spruce-3",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Coral?",
+          "answer": "93",
+          "entity": "Coral",
+          "retrieved": [
+            "spruce",
+            "cedar",
+            "willow"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "spruce-4",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Dover?",
+          "answer": "96",
+          "entity": "Dover",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "spruce-5",
+          "document": "spruce",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Spruce training policy, what is the standard deadline in days for Elm?",
+          "answer": "99",
+          "entity": "Elm",
+          "retrieved": [
+            "spruce",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "99",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-1",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Aster?",
+          "answer": "106",
+          "entity": "Aster",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "ash-2",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Basin?",
+          "answer": "109",
+          "entity": "Basin",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "ash-3",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Coral?",
+          "answer": "112",
+          "entity": "Coral",
+          "retrieved": [
+            "ash",
+            "birch",
+            "cedar"
+          ],
+          "prediction": "112",
+          "outcome": "correct"
+        },
+        {
+          "id": "ash-4",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Dover?",
+          "answer": "115",
+          "entity": "Dover",
+          "retrieved": [
+            "ash",
+            "cedar",
+            "maple"
+          ],
+          "prediction": null,
+          "outcome": "abstained"
+        },
+        {
+          "id": "ash-5",
+          "document": "ash",
+          "page": 1,
+          "category": "scan",
+          "question": "In the Ash inspection policy, what is the standard deadline in days for Elm?",
+          "answer": "118",
+          "entity": "Elm",
+          "retrieved": [
+            "ash",
+            "maple",
+            "cedar"
+          ],
+          "prediction": "118",
+          "outcome": "correct"
+        }
+      ]
+    }
+  }
+}
